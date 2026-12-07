@@ -21,14 +21,13 @@ export default async function LangLayout({
           src="/logo.png"
           alt="Sb0rka"
           className="site-logo"
-          width={120}
-          height={28}
-          style={{height: '28px', width: 'auto'}}
+          width={100}
+          height={20}
         />
       }
       projectLink="https://github.com/sb0rka/sb0rka"
-      chatLink="https://sb0rka.ru"
-      chatIcon={lang === 'ru' ? 'В Консоль' : 'To Console'}
+      chatLink="https://console.sb0rka.ru"
+      chatIcon={lang === 'ru' ? 'Консоль' : 'Console'}
     />
   );
 

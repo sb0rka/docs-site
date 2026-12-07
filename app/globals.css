@@ -1,5 +1,18 @@
 /* Дополнительные стили поверх nextra-theme-docs/style.css */
 
+/* Same box as the landing header logo (100×25). */
+.site-logo {
+  width: 100px;
+  height: auto;
+  max-height: 25px;
+}
+
 html:not(.dark) .site-logo {
   filter: brightness(0) saturate(100%);
+}
+
+/* Landing header console label is 14px with a 20px line. */
+.nextra-navbar a[href='https://console.sb0rka.ru'] {
+  font-size: 14px;
+  line-height: 20px;
 }
