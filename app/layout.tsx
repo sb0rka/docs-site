@@ -9,6 +9,20 @@ export const metadata: Metadata = {
     template: '%s – Sb0rka',
   },
   description: 'Managed PostgreSQL and encrypted secrets',
+  icons: {
+    icon: [
+      {
+        url: '/favicon-light.svg',
+        type: 'image/svg+xml',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/favicon-dark.svg',
+        type: 'image/svg+xml',
+        media: '(prefers-color-scheme: dark)',
+      },
+    ],
+  },
 };
 
 export default async function RootLayout({

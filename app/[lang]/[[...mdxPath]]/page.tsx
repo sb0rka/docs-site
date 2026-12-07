@@ -13,10 +13,14 @@ function normalizeMdxPath(mdxPath: string[] | string | undefined): string[] {
 // Index pages (index.mdx) use empty array; all others use their path segments.
 const ROUTES: string[][] = [
   [],
+  ['solutions', 'llm-api'],
+  ['solutions', 'vms'],
   ['solutions', 'databases'],
   ['solutions', 'secrets'],
   ['concepts', 'projects'],
   ['concepts', 'resources'],
+  ['concepts', 'organizations'],
+  ['concepts', 'telemetry'],
   ['cli', 'overview'],
   // ['cli', 'installation'],
   // ['cli', 'configuration'],

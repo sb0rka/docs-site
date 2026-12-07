@@ -43,6 +43,18 @@ const SUBDIR_META_BY_LOCALE = {
     console: {
       quickstart: 'Quickstart',
     },
+    solutions: {
+      'llm-api': 'LLM API Gateway',
+      vms: 'Managed micro-VMs',
+      databases: 'Managed PostgreSQL',
+      secrets: 'Encrypted secrets',
+    },
+    concepts: {
+      projects: 'Projects',
+      resources: 'Resources and tags',
+      organizations: 'Organizations',
+      telemetry: 'Telemetry',
+    },
   },
   ru: {
     cli: {
@@ -53,6 +65,18 @@ const SUBDIR_META_BY_LOCALE = {
     },
     console: {
       quickstart: 'Быстрый старт',
+    },
+    solutions: {
+      'llm-api': 'LLM API Gateway',
+      vms: 'Управляемые micro-VM',
+      databases: 'База данных PostgreSQL',
+      secrets: 'Зашифрованные секреты',
+    },
+    concepts: {
+      projects: 'Проекты',
+      resources: 'Ресурсы и теги',
+      organizations: 'Организации',
+      telemetry: 'Телеметрия',
     },
   },
 };
